@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+backend/uploads/children/*
+backend/uploads/content/*
+!backend/uploads/children/.gitkeep
+!backend/uploads/content/.gitkeep
+backend/models/*.onnx
+backend/local_settings.json
